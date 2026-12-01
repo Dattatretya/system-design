@@ -267,3 +267,5 @@ Queue → worker → retry → backoff → DLQ → Mini Kafka → Kafka → part
 For each feature consider security, authentication/authorization, concurrency, consistency, scalability, availability, performance, observability, retries, idempotency, timeouts, backpressure, resource cleanup, and failure handling.
 
 The final goal is that I can independently implement, reason about, debug, scale, and explain this system in a System Design interview.
+
+“Do not write implementation code unless I explicitly ask. Teach me one step at a time, let me implement it, and review my code when I share it.”
